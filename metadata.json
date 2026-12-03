@@ -1,0 +1,6 @@
+{
+  "name": "Cate Inu ($CINU)",
+  "description": "Half cat. Half inu. Cate Inu ($CINU) — the pair coin to CATE with automated holder rewards and live smart contract dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
