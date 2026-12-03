@@ -117,12 +117,12 @@ export default function App() {
               onOpenChartModal={() => setModalMode('chart')}
             />
             <MarqueeStrip />
-            <PayoutCounter totalData={totalData} />
+           {/* <PayoutCounter totalData={totalData} /> */}
             <FilmSection />
             <MeetSection />
             <StorySection />
             <TokenomicsSection />
-            <RewardsDashboard totalData={totalData} onRefreshTotal={handleRefreshTotal} />
+            {/* <RewardsDashboard totalData={totalData} onRefreshTotal={handleRefreshTotal} /> */}
             <BuySection onOpenBuyModal={() => setModalMode('buy')} />
             <VaultPreview onOpenVault={(memeId) => navigate('memes', memeId)} />
             <CommunitySection onOpenChartModal={() => setModalMode('chart')} />
