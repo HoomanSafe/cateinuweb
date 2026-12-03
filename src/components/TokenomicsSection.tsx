@@ -77,7 +77,7 @@ export function TokenomicsSection() {
                 Launch supply. Mint authority is revoked, so no more can be made.
               </dd>
             </div>
-            <div className="pt-5">
+            {/*<div className="pt-5">
               <dt className="tabular-nums font-[var(--display)] text-[clamp(2rem,3.9vw,4.2rem)] font-extrabold leading-[0.95] tracking-[-0.05em] text-[var(--dark)]">
                 {rewardFee.toFixed(2)}%
               </dt>
@@ -93,7 +93,7 @@ export function TokenomicsSection() {
               <dd className="mt-2.5 max-w-[15em] text-[0.95rem] leading-[1.4] text-[#1a0f04c2]">
                 Of supply locked in immutable vesting vaults so far.
               </dd>
-            </div>
+            </div>*/}
           </dl>
 
           <CopyAddressBar variant="orange" />
