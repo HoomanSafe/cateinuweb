@@ -65,7 +65,7 @@ export function TokenomicsSection() {
           </h2>
           <p className="cinu-lead max-w-[26em] text-[var(--dark)]">
             Fair launched, with the same rules for everyone. No presale, nothing hidden, and part
-            of every trade goes back to holders.
+      
           </p>
 
           <dl className="my-10 grid grid-cols-1 gap-5 border-t-[1.5px] border-[#1a0f0447] sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.25fr)_minmax(0,0.95fr)]">
