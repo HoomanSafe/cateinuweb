@@ -8,14 +8,14 @@ export const SITE_CONFIG = {
 
   // Replace these two social URLs and handles with your own X and Telegram links
   xHandle: '@cateinu_',
-  xUrl: 'https://x.com/cateinu_',
+  xUrl: 'https://x.com/',
   telegramHandle: 'OfficialCateInu',
-  telegramUrl: 'https://t.me/OfficialCateInu',
+  telegramUrl: 'https://t.me/',
 
   // Contract & Market links (chain-agnostic labels)
-  contractAddress: 'CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump',
+  contractAddress: 'TBD',
   dexScreenerUrl: 'https://dexscreener.com/',
-  swapExternalUrl: 'https://cateinu.fun/',
+  swapExternalUrl: 'https://cateinu.xyz/',
 
   // Tokenomics & Smart Contract Constants
   totalSupply: 1_000_000_000,
